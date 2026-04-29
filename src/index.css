@@ -1,0 +1,65 @@
+:root {
+  --bg-top: #f6efe6;
+  --bg-bottom: #d7d0c7;
+  --panel: rgba(255, 255, 255, 0.52);
+  --text-strong: #212121;
+  --text-soft: #59544d;
+  --muted: #807765;
+  --accent-strong: #565c65;
+  --accent-soft: #b1997c;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Bahnschrift', 'Trebuchet MS', sans-serif;
+
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-soft);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.8), transparent 34%),
+    linear-gradient(140deg, var(--bg-top), var(--bg-bottom));
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+}
+
+body,
+a,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: rgba(86, 92, 101, 0.2);
+  color: var(--text-strong);
+}
